@@ -1,8 +1,8 @@
 # Aura Design - Landing Page
 
-![Prévia do Projeto](./docs/preview.png)
+![Prévia do Projeto](./preview.png)
 
-> Landing page orientada a conversão, com hierarquia visual, copy focada em produto e desenvolvimento mobile-first alinhado a um design system. [Escreva aqui se é um projeto de estudo ou um trabalho para cliente.]
+> Landing page orientada a conversão, com hierarquia visual, copy focada em produto e desenvolvimento mobile-first alinhado a um design system.
 
 ### 🔗 [Acesse a Demo Ao Vivo](https://alanborgesdev.github.io/aura-design/)
 
@@ -11,8 +11,8 @@
 ### ✨ Funcionalidades Principais
 
 - **Design Responsivo:** abordagem mobile-first, adaptada para celulares, tablets e desktops.
-- **Design System:** [descreva o que você definiu: cores, tipografia, espaçamentos, componentes].
-- **Hierarquia visual e copy:** [descreva as seções da página, por exemplo: hero, benefícios, depoimentos, chamada para ação].
+- **Design System:** interface desenvolvida de forma alinhada a um design system.
+- **Hierarquia visual e copy:** página orientada a conversão, com copy focada no produto.
 
 ---
 
